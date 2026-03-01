@@ -1,4 +1,4 @@
-import { Photo } from './types';
+import type { Photo } from './types';
 
 export const mockPhotos: Photo[] = [
   {
