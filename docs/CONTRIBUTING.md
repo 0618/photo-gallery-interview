@@ -4,11 +4,11 @@ This project uses a structured branching strategy to facilitate mock interview s
 
 ## Branches
 
-- **`main`**: The "Source of Truth" repo. This branch contains the full solution for all levels (Junior, Mid-level, Senior). It corresponds to the "Recruiter/Interviewer" role.
-- **`candidate-base`**: The starting point for any candidate. It contains only the basic scaffold and the mock data layer. This branch should not have the solutions implemented.
-- **`stage/junior-solution`**: A branch that implements only the Junior level requirements (Question 1).
-- **`stage/mid-solution`**: A branch that implements up to Mid-level requirements (Question 2).
-- **`stage/senior-solution`**: A branch that implements the full requirements, including performance optimizations (Question 3).
+- **`main`**: The "Source of Truth" repo. This branch contains the full solution for all levels and the documentation. It corresponds to the "Recruiter/Interviewer" role.
+- **`candidate-base`**: The starting point for any candidate. It contains only the basic scaffold and the mock data layer. This branch has the implementation logic removed from `usePhotoGallery.ts` and simplified UI in `App.tsx`.
+- **`stage/junior-solution`**: Implements Phase 1: Basic UI rendering and the filter dropdown shell.
+- **`stage/mid-solution`**: Implements Phase 2: Core filtering and sorting logic.
+- **`stage/senior-solution`**: Implements Phase 3: The full solution including the custom hook logic (and potentially virtualization).
 
 ## Workflow for Interviewers
 
