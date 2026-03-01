@@ -7,13 +7,13 @@ import { usePhotoGallery } from './hooks/usePhotoGallery';
 function App() {
   const {
     filteredPhotos,
-    // filterType,
+    filterType,
     setFilterType,
+    selectedFilterValue,
     setSelectedFilterValue,
-    // selectedFilterValue,
-    // sortOrder,
-    // toggleSortOrder,
-    // filterOptions
+    sortOrder,
+    toggleSortOrder,
+    filterOptions
   } = usePhotoGallery(mockPhotos);
 
   return (
@@ -25,6 +25,36 @@ function App() {
             setFilterType(type);
             setSelectedFilterValue('all');
           }} />
+
+          {filterType !== 'none' && (
+            <div className="sub-filter">
+              <label>Select {filterType}: </label>
+              <select
+                value={selectedFilterValue}
+                onChange={(e) => setSelectedFilterValue(e.target.value)}
+                style={{ padding: '8px', borderRadius: '4px', border: '1px solid #ccc' }}
+              >
+                <option value="all">All {filterType}s</option>
+                {filterOptions.map(opt => (
+                  <option key={opt} value={opt}>{opt}</option>
+                ))}
+              </select>
+            </div>
+          )}
+
+          <button
+            onClick={toggleSortOrder}
+            style={{
+              padding: '8px 16px',
+              cursor: 'pointer',
+              borderRadius: '4px',
+              background: '#007bff',
+              color: 'white',
+              border: 'none'
+            }}
+          >
+            Sort: {sortOrder === 'asc' ? 'Newest First' : 'Oldest First'}
+          </button>
         </div>
       </header>
 
