@@ -1,0 +1,78 @@
+:root {
+  --primary-color: #007bff;
+  --bg-color: #f8f9fa;
+  --card-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --text-color: #333;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  background: white;
+  padding: 30px;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-weight: 700;
+  color: #111;
+  margin-top: 0;
+}
+
+.controls {
+  flex-wrap: wrap;
+}
+
+.photo-card {
+  transition: transform 0.2s, box-shadow 0.2s;
+  background: white;
+  border: none !important;
+  box-shadow: var(--card-shadow);
+}
+
+.photo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.photo-card img {
+  border-bottom: 1px solid #eee;
+}
+
+.photo-card h3 {
+  margin: 15px 10px 5px;
+  font-size: 1.1rem;
+}
+
+.photo-card p {
+  margin: 5px 10px 10px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+select, button {
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: #0056b3 !important;
+  transform: scale(1.02);
+}
+
+button:active {
+  transform: scale(0.98);
+}
