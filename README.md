@@ -1,29 +1,32 @@
-# Photo Gallery Mock Interview Project
+# Candidate Instructions: Photo Gallery Project
 
-This is a scaffolded React + TypeScript project designed for front-end coding interviews.
+Welcome! Your task is to build a photo gallery application with filtering and sorting capabilities.
 
-## Project Structure
+## Overview
+You are provided with a `mockPhotos` dataset in `src/data/mockPhotos.ts`.
 
-- `src/components`: UI components.
-- `src/hooks`: Advanced logic (Senior level).
-- `src/data`: Mock data and types.
-- `src/interviewer`: Instructions and rubrics for the interviewer.
-- `src/candidate`: Instructions for the candidate.
-- `docs/CONTRIBUTING.md`: Git branching strategy.
+## Tasks
 
-## Interview Levels
+### Phase 1: Junior Level
+1.  Display the photos in a responsive grid.
+2.  Each photo should show its title, location, and date.
+3.  Implement a dropdown menu that allows a user to "Filter By":
+    - Location
+    - Date
+    - None (Clear)
 
-1.  **Junior**: Basic UI rendering and component structure.
-2.  **Mid-level**: Filtering and sorting logic.
-3.  **Senior**: Custom hooks, performance optimization, and architectural patterns.
+### Phase 2: Mid-level
+1.  Implement the filtering logic:
+    - If "Location" is selected as the filter type, show a second dropdown with all unique locations.
+    - If "Date" is selected, show unique dates.
+    - Filtering the photos should update the UI in real-time.
+2.  Add a sort button (Toggle: Ascending / Descending) that sorts the currently visible photos.
 
-## Getting Started
+### Phase 3: Senior Level
+1.  The gallery needs to scale. Assume there are 10,000 photos. How can you ensure the app remains performant?
+2.  Refactor your data-fetching and filtering logic into a custom hook `usePhotoGallery`.
+3.  Implement a virtualization strategy to handle the large dataset.
 
+## Setup
 1.  `npm install`
 2.  `npm run dev`
-
-## Branching Strategy
-
-Refer to [CONTRIBUTING.md](docs/CONTRIBUTING.md) for details on how to manage candidate sessions using Git branches.
-- `main`: Full solution.
-- `candidate-base`: Clean scaffold for candidates.
